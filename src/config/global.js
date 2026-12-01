@@ -165,7 +165,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/622300_CF13_CFA.pdf',
+        download: 'downloads/622300_CF13_CFA.zip',
       },
       {
         icono: 'fas fa-download',
