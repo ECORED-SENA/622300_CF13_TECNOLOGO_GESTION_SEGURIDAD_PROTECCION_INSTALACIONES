@@ -433,7 +433,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/UfdGMqIu8X4?si=G_qVF52nLBL5TYyz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Sistemas para el reporte de información
+        figcaption Video. Partes de un reporte de información
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Sistema de Gestión Central (SGC)
@@ -461,7 +461,7 @@
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Gestión de grabaciones y evidencia digital
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
-          p La gestión de grabaciones de audio y video requiere controles específicos debido a su posible valor probatorio. Estos archivos deben conservarse en servidores seguros, con accesos segmentados según las responsabilidades del personal. Asimismo, pueden utilizarse metadatos o códigos hash para mantener controles sobre la integridad de la información y detectar modificaciones no autorizadas.
+          p La gestión de grabaciones de audio y video requiere controles específicos debido a su posible valor probatorio. Estos archivos deben conservarse en servidores seguros, con accesos segmentados según las responsabilidades del personal. Asimismo, pueden utilizarse metadatos o códigos #[i hash] para mantener controles sobre la integridad de la información y detectar modificaciones no autorizadas.
           .caja-1(data-aos="zoom-in").mb-3
             .row.align-items-center
               .col-xl-auto
@@ -626,7 +626,7 @@
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
           .caja-2.ajuste-2(data-aos="fade-right")
-            p.mb-0 Su gestión debe garantizar #[b integridad, trazabilidad y acceso controlado]. Los metadatos y códigos hash pueden utilizarse como mecanismos de control para mantener información sobre las características del archivo y respaldar su autenticidad.
+            p.mb-0 Su gestión debe garantizar #[b integridad, trazabilidad y acceso controlado]. Los metadatos y códigos #[i hash] pueden utilizarse como mecanismos de control para mantener información sobre las características del archivo y respaldar su autenticidad.
         .col-xl-auto.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           figure
             img(src='@/assets/curso/temas/t1/img60.jpg', alt='' style="width: 300px").m-auto

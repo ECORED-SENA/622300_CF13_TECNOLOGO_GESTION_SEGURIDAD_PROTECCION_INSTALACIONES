@@ -259,51 +259,52 @@ export default {
   referencias: [
     {
       referencia:
-        'ASIS International. (2005). Estándares y lineamientos para la gestión del riesgo en seguridad.',
+        'ASIS International. (2005). <i>Estándares y lineamientos para la gestión del riesgo en seguridad</i>.',
       link: '',
     },
     {
       referencia:
-        'ASIS International. (2011a). Manual de gestión de crisis: Lineamientos para la preparación, respuesta y continuidad operativa ante emergencias y crisis.',
+        'ASIS International. (2011a). <i>Manual de gestión de crisis: Lineamientos para la preparación, respuesta y continuidad operativa ante emergencias y crisis</i>.',
       link: '',
     },
     {
       referencia:
-        'ASIS International. (2011b). Manual de operadores de seguridad: Directrices operativas para centrales de monitoreo, verificación y respuesta.',
+        'ASIS International. (2011b). <i>Manual de operadores de seguridad: Directrices operativas para centrales de monitoreo, verificación y respuesta</i>.',
       link: '',
     },
     {
       referencia:
-        'ASIS International. (2011c). Manual POA investigación: Protección de activos, lineamientos para informes e investigación operativa.',
+        'ASIS International. (2011c). <i>Manual POA investigación: Protección de activos, lineamientos para informes e investigación operativa</i>.',
       link: '',
     },
     {
       referencia:
-        'ASIS International. (2011d). Manual seguridad de la información: Procedimientos para manejo, clasificación y protección de datos en operaciones de seguridad.',
+        'ASIS International. (2011d). <i>Manual seguridad de la información: Procedimientos para manejo, clasificación y protección de datos en operaciones de seguridad</i>.',
       link: '',
     },
     {
       referencia:
-        'ASIS International. (2012a). Manual de gestión en seguridad.',
-      link: '',
-    },
-    {
-      referencia: 'ASIS International. (2012b). Manual de seguridad física.',
+        'ASIS International. (2012a). <i>Manual de gestión en seguridad</i>.',
       link: '',
     },
     {
       referencia:
-        'Bermúdez. (2012). Manual de procedimiento para el personal de vigilantes de seguridad privada.',
+        'ASIS International. (2012b). <i>Manual de seguridad física</i>.',
       link: '',
     },
     {
       referencia:
-        'Delgado J. & Asociados (DEAS). (s. f.). Manual de la central de monitoreo.',
-      link: '',
+        'Bermúdez R., W. (2012). <i>Manual de procedimiento para el personal de vigilantes de seguridad privada</i> (2.ª ed.).',
+      link: 'https://es.scribd.com/document/401917375/Manual-Procedimiento-Personal-Vigilantes-Seguridad-Privada?utm_source=chatgpt.com',
     },
     {
       referencia:
-        'Presidencia de la República de Colombia. (1994). Decreto 356 de 1994, por el cual se expide el Estatuto de Vigilancia y Seguridad Privada.',
+        'Decreto Ley 356 de 1994. Por el cual se expide el Estatuto de Vigilancia y Seguridad Privada. 11 de febrero de 1994. Diario Oficial n.º 41.220.',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1341&utm_source=chatgpt.com',
+    },
+    {
+      referencia:
+        'Delgado J. & Asociados (DEAS). (s. f.). <i>Manual de la central de monitoreo</i>.',
       link: '',
     },
   ],
@@ -314,7 +315,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],

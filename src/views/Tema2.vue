@@ -36,7 +36,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/aAe2IgaxZ3w?si=wlDKR7r8NEW5wI7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Gestión documental y archivo.
+        figcaption Video. Gestión documental, archivo y normativa - Introducción.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Importancia operativa de la documentación
@@ -762,7 +762,7 @@
           .titulo-tercer-nivel.mb-5(data-aos="fade-right")
             img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
             h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Ejemplo de aplicación tecnológica
-      p Un #[b panel de alarma Honeywell conectado a cámaras IP] puede generar una señal de intrusión y asociarla automáticamente con la cámara correspondiente. El software de monitoreo presenta al operador la información vinculada con el evento, permitiéndole determinar si corresponde a un ingreso real, una falsa alarma o una condición derivada de la configuración del sistema.
+      p Un #[b panel de alarma Honeywell conectado a cámaras IP] puede generar una señal de intrusión y asociarla automáticamente con la cámara correspondiente. El #[i software] de monitoreo presenta al operador la información vinculada con el evento, permitiéndole determinar si corresponde a un ingreso real, una falsa alarma o una condición derivada de la configuración del sistema.
       p.mb-0  Este tipo de integración permite relacionar #[b detección, análisis, respuesta y registro], disminuyendo los tiempos necesarios para gestionar una señal.
       Separador
       #t_2_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
@@ -930,7 +930,12 @@
                   span H
                 | 
                 p.mb-0 Equipos de emergencia, como extintores y botiquines. 
-            p.mb-0 Accesos con restricciones.
+              li 
+                .lista-ol--cuadro__vineta
+                  span I
+                | 
+                p.mb-0 Accesos con restricciones. 
+            
       p.mb-5 Estos elementos deben mantenerse en condiciones que permitan ejecutar las actividades asignadas sin generar riesgos adicionales para el personal o para la información gestionada.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
@@ -1310,7 +1315,7 @@
       Separador
       #t_2_9.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 2.9 Funciones del personal
-      p.mb-5 Los manuales operativos deben definir con claridad las #[b funciones correspondientes a cada cargo], evitando vacíos de responsabilidad o duplicidad de actuaciones. La asignación precisa de funciones permite establecer qué actividades corresponden ejecutar, supervisar, registrar o coordinar durante la operación.
+      p.mb-5 Los manuales operativos deben definir con claridad las #[b funciones correspondientes a cada cargo], evitando vacíos de responsabilidad o duplicidad de actuaciones. La asignación precisa de funciones permite establecer qué actividades corresponde ejecutar, supervisar, registrar o coordinar durante la operación.
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Funciones del operador
@@ -1600,7 +1605,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/-n6PGWsikUg?si=04TSxWXXRrHHOP5-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Presentación de resultados.
+        figcaption Video. Análisis y presentación de resultados: introducción
       .titulo-tercer-nivel.mb-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/t1/img3.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Estructura del informe
@@ -1639,7 +1644,7 @@
               .row.justify-content-center.mb-3
                 .col-8
                   img(src='@/assets/curso/temas/t2/img117.svg' style="max-width: 90px").m-auto
-              p.mb-0.text-center Capturas de pantalla del software de monitoreo. 
+              p.mb-0.text-center Capturas de pantalla del #[i software] de monitoreo.
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -2011,8 +2016,8 @@
             figure
               img(src='@/assets/curso/temas/t2/img146.svg', alt='' style="max-width: 85px").m-auto
           .col-xl.mb-4.mb-lg-0
-            h4 Manejo de Emergencias, Consignas y Servicios de Seguridad
-            p.mb-0 Se invita a leer el documento “#[b Manejo de Emergencias, Consignas y Servicios de Seguridad]”, donde se aborda la gestión de emergencias en los servicios de seguridad privada, los sistemas de comunicación, la atención de eventos críticos, las funciones del personal, los lineamientos de seguridad y la aplicación de consignas y procedimientos operativos.
+            h4 Manejo de emergencias, consignas y servicios de seguridad
+            p.mb-0 Se invita a leer el documento “#[b Manejo de emergencias, consignas y servicios de seguridad]”, donde se aborda la gestión de emergencias en los servicios de seguridad privada, los sistemas de comunicación, la atención de eventos críticos, las funciones del personal, los lineamientos de seguridad y la aplicación de consignas y procedimientos operativos.
           .col-xl-2
             a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Consignas_Servicios_Seguridad.pdf')" target="_blank" type="application/pdf")
               span Descargar
